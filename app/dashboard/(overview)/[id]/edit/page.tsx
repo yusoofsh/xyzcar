@@ -9,8 +9,12 @@ export const metadata: Metadata = {
   title: "Edit Products",
 };
 
-const InvoiceEditPage = async ({ params }: { params: { id: string } }) => {
-  const id = params.id;
+const InvoiceEditPage = async ({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}) => {
+  const { id } = await params;
   const [invoice] = await Promise.all([fetchInvoiceById(id)]);
 
   if (!invoice) {
