@@ -3,7 +3,7 @@
   // "extends": "@vercel/style-guide/typescript",
   "compilerOptions": {
     "target": "ES2015",
-    "lib": ["DOM.Iterable", "ESNext"],
+    "lib": ["DOM", "DOM.Iterable", "ESNext"],
     "module": "ESNext",
     "jsx": "preserve",
     "moduleResolution": "Bundler",

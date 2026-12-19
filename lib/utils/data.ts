@@ -17,7 +17,8 @@ async function executeQuery<T>(
 ): Promise<T[]> {
   noStore();
 
-  return (await sql<T>(query, ...params)).rows;
+  const result = await sql(query, ...params);
+  return result.rows as T[];
 }
 
 export async function fetchRevenue() {

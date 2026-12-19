@@ -17,9 +17,11 @@ const UpdateInvoice = FormSchema.omit({ id: true });
 
 export type State = {
   errors?: {
-    customerId?: string[];
-    amount?: string[];
-    status?: string[];
+    merek?: string[];
+    jenis?: string[];
+    jumlah_stok?: string[];
+    harga?: string[];
+    keterangan?: string[];
   };
   message?: string | null;
 };
